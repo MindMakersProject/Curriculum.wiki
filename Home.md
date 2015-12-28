@@ -4,4 +4,5 @@ Welcome to the **Curriculum** wiki!
 
 The curriculum is broken up into 8 modules:
 
+* [[Syllabus]]
 
