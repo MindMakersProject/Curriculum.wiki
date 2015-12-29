@@ -43,7 +43,7 @@ Refer to the [[Program Goals]] page for more details.
 * Mid-April - 6-week class for students kicks off
 * August - Exhibit unveiled to the public
 
-## Resources
+## Sections
 
 Review the pages below for more information various aspects of the project:
 
