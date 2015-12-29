@@ -9,7 +9,7 @@ Mind Makers is an unconventional educational initiative created by a NASA JPL en
 The target audience for the course is as follows:
 
 * No significant existing engineering experience
-* Any Adult older than 18
+* Any adult older than 18
 * Students spend 6-8 hours of time for 6 weeks
 
 ### Program Structure
