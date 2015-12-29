@@ -1,5 +1,3 @@
-Welcome to the **Curriculum** wiki!
-
 ## Overview
 
 Mind Makers is an unconventional educational initiative created by a NASA JPL engineer to help expand the future of the STEM field community. Under the mentorship of engineers from some of the most creative companies in the country, adult participants from underrepresented or unconventional backgrounds will be introduced to concepts that are key to developing technology through a hands-on and interactive project. 
