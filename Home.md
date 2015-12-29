@@ -4,6 +4,18 @@ Mind Makers is an unconventional educational initiative created by a NASA JPL en
 
 View the [official website here](http://www.mindmakersproject.org/). Further reading in the [brainstorming document](https://docs.google.com/document/d/1SfzODd5rIF3k4L36YUrNWiCxCkh1Gchu8hO48y6U8Ow/edit?ts=5681ae55).
 
+## Sections
+
+Review the pages below for more information various aspects of the project:
+
+* [[Mission]]
+* [[Key Roles]]
+* [[Curriculum Planning]]
+* [[Open Questions]]
+* [[Program Exhibit]]
+* [[Top Risks]]
+* [[Open Questions]]
+
 ### Target Audience
 
 The target audience for the course is as follows:
@@ -42,18 +54,6 @@ Refer to the [[Program Goals]] page for more details.
 * March - Application opens for people to sign up
 * Mid-April - 6-week class for students kicks off
 * August - Exhibit unveiled to the public
-
-## Sections
-
-Review the pages below for more information various aspects of the project:
-
-* [[Mission]]
-* [[Key Roles]]
-* [[Curriculum Planning]]
-* [[Open Questions]]
-* [[Program Exhibit]]
-* [[Top Risks]]
-* [[Open Questions]]
 
 ## Partners:
 
