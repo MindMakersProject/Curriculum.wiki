@@ -83,6 +83,7 @@ Review the pages below for more information various aspects of the project:
 
 ## Partners:
 
+* TEDxLA
 * Golden
 * Earth Angels
 * CodePath
