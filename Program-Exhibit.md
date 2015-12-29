@@ -6,6 +6,8 @@
     - One part that is completed by existing engineers that are building this.  
     - Second part is the students plugging in their work into a larger system 
 
+## Modules
+
 - 5 modules for the senses in the exhibit / room: 
     - Sight 
     - Smell 
@@ -13,7 +15,8 @@
     - Hearing 
     - Brain 
 
-- Modules 
-    - 1. Walking into a mouth 
-        - Taste buds with sensors and LEDs
-        - Student might build individual taste buds
+## Taste
+
+- 1. Walking into a mouth 
+  - Taste buds with sensors and LEDs
+  - Student might build individual taste buds
