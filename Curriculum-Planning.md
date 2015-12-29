@@ -20,6 +20,6 @@
      - Mentor checkins 
      - 1 deliverable at the end of the 6 weeks 
 
-   - Group 
-      - How do you form meaningful teams? 
-      - Formation mixer? Survey questions?
+  - Group 
+     - How do you form meaningful teams? 
+     - Formation mixer? Survey questions?
