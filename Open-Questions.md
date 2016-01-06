@@ -1,6 +1,6 @@
 Open questions to discuss:
 
-- How do we guide people into a specialty? 
+- How do we guide prospective students into a particular engineering specialty? 
 - What does the pre-work look for the class? 
     - What does selection / admissions look like? 
 - How do we create a clear alumni path to paying it forward? 
