@@ -2,6 +2,8 @@
 
 The following roles are involved in executing this program:
 
+* Business Organization
+  * Formation, planning, documenting around NPO
 * Outreach Coordination
   * Messaging, sending messages
   * Finding and leveraging outreach channels
