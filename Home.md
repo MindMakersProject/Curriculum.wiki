@@ -16,6 +16,18 @@ Review the pages below for more information various aspects of the project:
 * [[Top Risks]]
 * [[Open Questions]]
 
+## Playbook
+
+The following is a playbook focused on making organizing this program reproducible to a broader audience. The playbook is used to capture guidelines and process to be followed for organizers interested in creating a "chapter" in their city:
+
+ - [[Outreach]]
+ - [[Admissions]]
+ - [[Session Syllabus]]
+ - [[Class Operations]]
+ - [[Measuring Success]]
+ - [[Engaging Alumni]]
+ - [[Organizing Organizers]]
+ 
 ### Target Audience
 
 The target audience for the course is as follows:
