@@ -3,6 +3,8 @@
   - How is success measured during class?
   - How is success measured after class?
 
+## Metrics
+
 Core metrics for measuring program success:
 
 - Completion rate
@@ -10,6 +12,8 @@ Core metrics for measuring program success:
 - Involvement rate
   - How many alumni give back after the program? 
   
+## Methods
+
 Pre/Post surveys:  
 
   - "How confident are you in your ability to learn something new?"
