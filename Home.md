@@ -20,7 +20,7 @@ Review the pages below for more information various aspects of the project:
 
 The following is a playbook focused on making organizing this program reproducible to a broader audience. The playbook is used to capture guidelines and process to be followed for organizers interested in creating a "chapter" in their city:
 
- - [[Outreach]]
+ - [[Student and Volunteer Outreach]]
  - [[Admissions]]
  - [[Session Syllabus]]
  - [[Class Operations]]
