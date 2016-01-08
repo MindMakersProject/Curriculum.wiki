@@ -28,6 +28,8 @@ The following is a playbook focused on making organizing this program reproducib
  - [[Engaging Alumni]]
  - [[Organizing Organizers]]
  
+## Program Summary 
+
 ### Target Audience
 
 The target audience for the course is as follows:
