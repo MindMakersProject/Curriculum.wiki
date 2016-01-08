@@ -11,6 +11,7 @@ Review the pages below for more information various aspects of the project:
 * [[MindMakers Mission]]
 * [[Key Roles]]
 * [[Curriculum Planning]]
+* [[Software Platform]] 
 * [[Program Metrics]]
 * [[Program Exhibit]]
 * [[Top Risks]]
