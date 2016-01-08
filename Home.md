@@ -8,7 +8,7 @@ View the [official website here](http://www.mindmakersproject.org/). Further rea
 
 Review the pages below for more information various aspects of the project:
 
-* [[Mission]]
+* [[MindMakers Mission]]
 * [[Key Roles]]
 * [[Curriculum Planning]]
 * [[Program Metrics]]
