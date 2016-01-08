@@ -11,7 +11,6 @@ Review the pages below for more information various aspects of the project:
 * [[Mission]]
 * [[Key Roles]]
 * [[Curriculum Planning]]
-* [[Open Questions]]
 * [[Program Exhibit]]
 * [[Top Risks]]
 * [[Open Questions]]
