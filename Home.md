@@ -54,7 +54,7 @@ The program is designed to focus on empowering individuals and helping them to d
  * New appreciation the value of teaching others
  * Discovering that engineering is very creative and empowering
 
-Refer to the [[Program Goals]] page for more details. 
+Refer to the [[Program Metrics]] page for more details. 
 
 ### Timeline
 
