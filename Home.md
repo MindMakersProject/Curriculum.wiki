@@ -22,7 +22,7 @@ The following is a playbook focused on making organizing this program reproducib
 
  - [[Student and Volunteer Outreach]]
  - [[Student Admissions]]
- - [[Session Syllabus]]
+ - [[Session Breakdown]]
  - [[Class Operations]]
  - [[Measuring Success]]
  - [[Engaging Alumni]]
