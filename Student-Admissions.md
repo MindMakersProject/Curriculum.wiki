@@ -2,11 +2,6 @@
 
 ## Overview
 
-- Timeline: 
-  - Applications open in March 
-  - Open house session in March
-  - Selecting up to 60 people to participate
-
 - Elements
   - Open-house
   - Application
@@ -14,6 +9,20 @@
   - Interviews
   - Processing
   - Track Selection (Electrical, Mechanical, Software)
+
+- Timeline: 
+  - Applications open in March 
+  - Open house session in March
+  - Selecting up to 60 people to participate
+
+The general admissions process might look like:
+
+   - Application is filled out 
+   - Pre-work is sent 
+   - Student submits pre-work 
+   - Interview is scheduled 
+   - Interview notes are taken 
+   - Offer acceptance notice via email
 
 ## Open House Session
 
@@ -43,27 +52,18 @@
 ## Interviews 
 
   - Interviews? What do you ask during the interview? 
-
   - What are we selecting for? 
     - Passionate about the mission 
-    - Clear motivations 
+    - Clear motivations for learning engineering
 
 ## Tracks 
 
   - Group students into tracks 
     - Questionnaire related to different tracks 
-      - Do you like building things with your hands? 
+      - ie Do you like building things with your hands? 
     - Track mobility 
       - All aspects are covered for students 
 
 ## Processing
 
-- Who is processing applications? 
-   
-- What are the stages  
-     - Application is filled out 
-     - Pre-work is sent 
-     - Student sends in pre-work 
-     - Interview is scheduled 
-     - Interview notes are taken 
-     - Offer acceptance notice via email
+- Who is processing the applications? 
