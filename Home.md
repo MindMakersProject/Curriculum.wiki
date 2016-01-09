@@ -13,7 +13,6 @@ Review the pages below for more information various aspects of the project:
 * [[Curriculum Planning]]
 * [[Software Platform]] 
 * [[Program Metrics]]
-* [[Program Exhibit]]
 * [[Top Risks]]
 * [[Open Questions]]
 
@@ -26,6 +25,7 @@ The following is a playbook focused on making organizing this program reproducib
  - [[Session Breakdown]]
  - [[Class Operations]]
  - [[Measuring Success]]
+ - [[Program Exhibit]]
  - [[Engaging Alumni]]
  - [[Organizing Organizers]]
  
