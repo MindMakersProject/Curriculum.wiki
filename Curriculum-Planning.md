@@ -3,10 +3,9 @@
 - Action item 
     - 6-week core outline 
     - 2-week bonus? 
-
-
-- Series of progressive modules 
-- Active learning vs passive learning 
+- High-level
+  - Series of progressive modules 
+  - Focus on active learning vs passive learning 
 - Modules 
   - What are the takeaways for this unit?
   - Motivational and Inspirational Highlights
@@ -20,7 +19,6 @@
       - Electrical 
       - Mechanical 
       - Software 
-
 - Notes 
   - Everyone is aware of what the overall team is doing 
   - Content for all tracks available to all students 
