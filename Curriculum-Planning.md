@@ -1,7 +1,7 @@
 ## Design
 
-- Action item 
-    - 6-week core outline 
+- Action items
+    - Put together a 6-week core outline 
     - 2-week bonus? 
 - High-level
   - Series of progressive modules 
