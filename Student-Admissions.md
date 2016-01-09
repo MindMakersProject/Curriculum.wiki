@@ -30,7 +30,7 @@
 
 - Questions 
     - Where does the application live? 
-    - What information on the initial application? 
+    - What information is requested on the initial application? 
 
 ## Pre-work
   
