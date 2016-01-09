@@ -15,10 +15,10 @@
     - Video + Slides 
       - Starter Code 
       - Guides 
-    - 3 tracks 
-      - Electrical 
-      - Mechanical 
-      - Software 
+  - 3 tracks 
+    - Electrical 
+    - Mechanical 
+    - Software 
 - Notes 
   - Everyone is aware of what the overall team is doing 
   - Content for all tracks available to all students 
