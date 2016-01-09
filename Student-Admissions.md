@@ -2,7 +2,8 @@
 
 ## Overview
 
-- Elements
+The following elements related to admissions:
+
   - Open-house
   - Application
   - Pre-work
@@ -10,10 +11,14 @@
   - Processing
   - Track Selection (Electrical, Mechanical, Software)
 
-- Timeline: 
+### Timeline
+ 
   - Applications open in March 
   - Open house session in March
   - Selecting up to 60 people to participate
+
+
+### Process
 
 The general admissions process might look like:
 
