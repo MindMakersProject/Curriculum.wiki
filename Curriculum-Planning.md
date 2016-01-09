@@ -1,15 +1,21 @@
+- Action items
+  - Put together a 6-week core outline 
+  - 2-week bonus? 
+
 ## Design
 
-- Action items
-    - Put together a 6-week core outline 
-    - 2-week bonus? 
-- High-level
-  - Series of progressive modules 
-  - Focus on active learning vs passive learning 
-- Modules 
-  - What are the takeaways for this unit?
-  - Motivational and Inspirational Highlights
+Curriculum should be designed as a series of progressive modules with a focus on active learning rather passive learning. This means making the curriculum as hands-on and application-based as possible. 
+
+### Module Design
+
+A curriculum is a series of modules. For each module in a curriculum, the following elements should be evaluated:
+
+  - What are the overall takeaways for this unit?
+  - What motivational or inspirational information should I include?
+    - i.e Teaching is the best way to reinforce learning
+    - i.e This can be challenging and frustrating at first, and that's normal.
   - Technical Learning Milestones 
+    - What major technical learning milestones should be hit in this unit?
   - Content
     - In-person + Discussion + Exercises 
     - Video + Slides 
@@ -19,15 +25,11 @@
     - Electrical 
     - Mechanical 
     - Software 
-- Notes 
-  - Everyone is aware of what the overall team is doing 
-  - Content for all tracks available to all students 
-  - Pairing and admissions 
-  - Assign accountability to students 
-  - Software engineers building website to host the content
 
 ## Required Curriculum
  
+The following curriculum will have to be developed:
+
 - Setup and orientation videos 
   - Setup my system 
   - Loading libraries 
