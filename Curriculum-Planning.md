@@ -2,6 +2,8 @@
   - Put together a 6-week core outline 
   - 2-week bonus? 
 
+* [Curriculum Google Doc](https://docs.google.com/document/d/1Nz-ozF8BTNNxB47I5EqdLUatVG5vxZEbXkZSkFnfjTo/edit)
+
 ## Design
 
 Curriculum should be designed as a series of progressive modules with a focus on active learning rather passive learning. This means making the curriculum as hands-on and application-based as possible. 
