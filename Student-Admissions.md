@@ -1,5 +1,7 @@
 **TODO** The process by which people are admitted into the program:
 
+* [Admissions Google Doc](https://docs.google.com/a/thecodepath.com/document/d/1D3B14Qa8pKEfrs9HsuNC_clzTMagS89PhT5qwgeSLzQ/edit?usp=docslist_api)
+
 ## Overview
 
 The following elements related to admissions:
