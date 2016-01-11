@@ -76,3 +76,11 @@ Refer to the [[Program Metrics]] page for more details.
 * Golden
 * Earth Angels
 * CodePath
+
+## Documents
+
+List of relevant Google Docs:
+
+ * [People Spreadsheet](https://docs.google.com/spreadsheets/d/1yLia6DQ-a0tnfc1U6SFkBhTkXvPJZuPPuOnkI_5dEUw/edit#gid=1115267720)
+ * [Admissions Planning]( https://docs.google.com/a/thecodepath.com/document/d/1D3B14Qa8pKEfrs9HsuNC_clzTMagS89PhT5qwgeSLzQ/edit?usp=docslist_api)
+ * [Curriculum Planning](https://docs.google.com/document/d/1Nz-ozF8BTNNxB47I5EqdLUatVG5vxZEbXkZSkFnfjTo/edit)
